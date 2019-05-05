@@ -1,0 +1,2 @@
+Welcome to the React-Calculator wiki!
+![](https://github.com/calvintts/React-Calculator/blob/master/Screen%20Shot%202019-05-04%20at%207.29.51%20PM.png)
